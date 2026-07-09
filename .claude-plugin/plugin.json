@@ -1,0 +1,10 @@
+{
+  "name": "scribe",
+  "description": "Grammar checking and rephrasing for prose you paste or write in Claude Code — on demand via /grammar, or automatically when you ask for a review.",
+  "version": "0.1.0",
+  "author": {
+    "name": "mstephenn"
+  },
+  "license": "MIT",
+  "keywords": ["grammar", "writing", "editing", "rephrase"]
+}

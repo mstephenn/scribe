@@ -1,0 +1,24 @@
+{
+  "name": "scribe",
+  "id": "scribe",
+  "owner": {
+    "name": "mstephenn"
+  },
+  "metadata": {
+    "description": "Grammar checking and rephrasing for prose you paste or write in Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "scribe",
+      "source": "./",
+      "description": "Grammar checking and rephrasing for prose you paste or write in Claude Code — on demand via /grammar, or automatically when you ask for a review.",
+      "version": "0.1.0",
+      "author": {
+        "name": "mstephenn"
+      },
+      "keywords": ["grammar", "writing", "editing", "rephrase"],
+      "category": "productivity"
+    }
+  ]
+}
