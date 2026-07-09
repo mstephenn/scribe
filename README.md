@@ -5,7 +5,7 @@ your Claude Code session.
 
 ## What it does
 
-- **`/grammar`** — on-demand grammar check and rephrase. Pass text, a file
+- **`/scribe:grammar`** — on-demand grammar check and rephrase. Pass text, a file
   path, or run it with nothing to check the most recent prose in the
   conversation.
 - **`grammar-review` skill** — auto-triggers when you paste or write your own
@@ -28,6 +28,8 @@ list of what changed and why. No diff markup, no issues-only mode.
 ```
 claude --plugin-dir ./scribe
 ```
+
+(run from the directory containing your clone of this repo)
 
 ## License
 

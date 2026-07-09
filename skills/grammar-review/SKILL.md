@@ -31,8 +31,8 @@ awkward phrasing, then respond using the process below.
 - Tighten awkward or run-on phrasing.
 - Preserve the original meaning, tone, and voice — do not over-formalize casual
   text.
-- Leave code blocks and non-prose content untouched; only edit surrounding
-  prose.
+- Leave code blocks, commands, and other non-prose content untouched; only edit
+  surrounding prose.
 - If the text is already clean, say so briefly instead of forcing changes for
   the sake of changing something.
 
