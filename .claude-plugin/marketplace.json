@@ -5,19 +5,19 @@
     "name": "mstephenn"
   },
   "metadata": {
-    "description": "Grammar checking and rephrasing for prose you paste or write in Claude Code.",
-    "version": "0.1.0"
+    "description": "Grammar checking, summarizing, and expanding prose you paste or write in Claude Code.",
+    "version": "0.3.0"
   },
   "plugins": [
     {
       "name": "scribe",
       "source": "./",
-      "description": "Grammar checking and rephrasing for prose you paste or write in Claude Code — on demand via /grammar, or automatically when you ask for a review.",
-      "version": "0.1.0",
+      "description": "Grammar checking, summarizing, and expanding prose you paste or write in Claude Code — on demand via /grammar, /summarize, /expand, or automatically when you ask for a review.",
+      "version": "0.3.0",
       "author": {
         "name": "mstephenn"
       },
-      "keywords": ["grammar", "writing", "editing", "rephrase"],
+      "keywords": ["grammar", "writing", "editing", "rephrase", "summarize", "expand"],
       "category": "productivity"
     }
   ]

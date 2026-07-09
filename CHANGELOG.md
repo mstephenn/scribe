@@ -5,6 +5,30 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.3.0] - 2026-07-09
+
+### Added
+
+- `/scribe:summarize` command — condenses prose down to key points, decisions,
+  and action items. Accepts pasted text, a file path, or no argument (uses the
+  most recent prose in the conversation).
+- `/scribe:expand` command — elaborates terse or short prose into a more
+  detailed version, adding context and reasoning without inventing facts.
+  Same input handling as the other commands.
+- Both share the em-dash-free, human-sounding output style and end-of-response
+  retry offer introduced in 0.2.0.
+
+## [0.2.0] - 2026-07-09
+
+### Changed
+
+- Rewrites no longer use em dashes; phrasing is rephrased with periods,
+  commas, or plain connectors instead.
+- Output now reads more like natural human writing rather than polished AI
+  copy, for both `/scribe:grammar` and the `grammar-review` skill.
+- Both now end with a one-line offer to retry, use a different tone, or
+  revert to the original, acted on only if the user replies.
+
 ## [0.1.0] - 2026-07-09
 
 ### Added

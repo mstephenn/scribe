@@ -20,7 +20,10 @@ using the exact process below.
 - Fix grammar, spelling, and punctuation errors.
 - Tighten awkward or run-on phrasing.
 - Preserve the original meaning, tone, and voice — do not over-formalize casual
-  text.
+  text. The rewrite should read like something a person actually typed, not
+  polished AI copy.
+- Do not use em dashes (—) in the rewritten text. Rephrase with a period,
+  comma, or a plain connector (e.g. "and", "so", "but") instead.
 - Leave code blocks, commands, and other non-prose content untouched; only edit
   surrounding prose.
 - If the text is already clean, say so briefly instead of forcing changes for the
@@ -35,6 +38,8 @@ Always respond in this order, with nothing else added:
 2. A short bullet list of what changed and why (e.g. "fixed subject-verb
    agreement", "shortened run-on sentence"). If nothing changed, this list is a
    single bullet saying so.
+3. A one-line retry offer, e.g. "Want another pass, a different tone, or to
+   revert to the original?" Only act on this if the user replies to it.
 
 Do not use diff markup (no strikethrough/insertion formatting). Do not produce an
 issues-only list without the rewritten text.
